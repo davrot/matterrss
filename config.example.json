@@ -1,0 +1,62 @@
+{
+  "mattermost": {
+    "base_url": "https://chat.uni-bremen.de",
+    "username": "USER-REDACTED",
+    "password": "PASSWORD-REDACTED",
+    "totp_secret": "2FA-AUTENTICATOR-KEY-REDACTED",
+    "team": "uni-bremen",
+    "channel": "security_rss",
+    "channel_id": "r6xdk1xx1fgddqo3633z3wep7a"
+  },
+  "token_file": "mattermost_token.json",
+  "feeds": [
+    {
+      "name": "heise security Alerts",
+      "url": "https://www.heise.de/security/Alerts/feed.xml"
+    },
+    {
+      "name": "ubuntu security",
+      "url": "https://ubuntu.com/security/notices/rss.xml"
+    },
+    {
+      "name": "php.net news",
+      "url": "https://www.php.net/news.rss"
+    },
+    {
+      "name": "CERT-Bund WID",
+      "url": "https://wid.cert-bund.de/content/public/securityAdvisory/rss"
+    },
+    {
+      "name": "proxmox",
+      "url": "https://my.proxmox.com/en/announcements/rss"
+    },
+    {
+      "name": "nginx",
+      "url": "https://nginx.org/index.rss"
+    },
+    {
+      "name": "nodejs",
+      "url": "https://nodejs.org/feed.xml"
+    },
+    {
+      "name": "docker",
+      "url": "https://www.docker.com/blog/feed/"
+    },
+    {
+      "name": "kubernetes",
+      "url": "https://kubernetes.io/feed.xml"
+    },
+    {
+      "name": "wordpress",
+      "url": "https://wordpress.org/news/feed/"
+    },
+    {
+      "name": "typo3 security",
+      "url": "https://typo3.org/rss-security"
+    }
+  ],
+  "state_file": "state.json",
+  "timeout": 30,
+  "max_items_per_run": 20,
+  "include_summary": false
+}

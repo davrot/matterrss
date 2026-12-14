@@ -1,0 +1,12 @@
+.debs
+__pycache__/
+.pwbrowsers
+.sysroot
+.uv-cache
+.venv
+.pi
+config.json
+state.json
+mattermost_token.json
+old
+
